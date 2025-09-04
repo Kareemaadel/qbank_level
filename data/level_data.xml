@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="1">
+    <record id="level_easy" model="qbank.level">
+        <field name="name">Easy</field>
+        <field name="description">Basic conceptual questions suitable for beginners</field>
+        <field name="status">active</field>
+        <field name="sequence">1</field>
+    </record>
+    <record id="level_intermediate" model="qbank.level">
+        <field name="name">Intermediate</field>
+        <field name="description">Moderate analytical questions</field>
+        <field name="status">active</field>
+        <field name="sequence">2</field>
+    </record>
+    <record id="level_hard" model="qbank.level">
+        <field name="name">Hard</field>
+        <field name="description">Complex problem-solving questions</field>
+        <field name="status">active</field>
+        <field name="sequence">3</field>
+    </record>
+    <record id="level_unlimited" model="qbank.level">
+        <field name="name">Unlimited</field>
+        <field name="description">Mixed difficulty questions for flexible use</field>
+        <field name="status">active</field>
+        <field name="sequence">99</field>
+    </record>
+</odoo>
